@@ -79,13 +79,13 @@
       "expected": "StartBinomialEllerMatrix n Vælg k SlutBinomialEllerMatrix"
     },
     "BinomialFromFrac_3": {
-      "expected": "venstre parantes Start Brøk n Over k Slut Brøk højre parantes"
+      "expected": "venstre parentes n divideret med k højre parentes"
     },
     "BinomialFromFrac_4": {
-      "expected": "venstre parantes Start Brøk n Over k Slut Brøk højre parantes"
+      "expected": "venstre parentes n divideret med k højre parentes"
     },
     "BinomialFromFrac_5": {
-      "expected": "venstre parantes Start Brøk n Over k Slut Brøk højre parantes"
+      "expected": "venstre parentes n divideret med k højre parentes"
     },
     "UnnecessarySpaces_0": {
       "expected": "5"
@@ -97,10 +97,10 @@
       "expected": "en halv minus fem attendedele"
     },
     "NegativeVulgarFraction_1": {
-      "expected": "minus Start Brøk 5,2 Over a Slut Brøk"
+      "expected": "minus 5,2 divideret med a"
     },
     "NegativeVulgarFraction_2": {
-      "expected": "minus Start Brøk 5,2 Over 18 Slut Brøk"
+      "expected": "minus 5,2 divideret med 18"
     },
     "TrivialStuff_0": {
       "expected": "a er lig med b"
@@ -244,7 +244,7 @@
       "expected": ""
     },
     "Issue279_1": {
-      "expected": "StartLayout 1. Række  med Label venstre parantes 3 prik 1 prik 10 højre parantes SlutLabel SlutLayout"
+      "expected": "StartLayout 1. Række  med Label venstre parentes 3 prik 1 prik 10 højre parentes SlutLabel SlutLayout"
     },
     "Issue320_0": {
       "expected": "partielle afledte"
@@ -265,7 +265,7 @@
       "expected": "partielle afledte partielle afledte x"
     },
     "Issue320_6": {
-      "expected": "venstre parantes Start Brøk partielle afledte kvadreret Over partielle afledte x kvadreret Slut Brøk plus Start Brøk partielle afledte kvadreret Over partielle afledte y kvadreret Slut Brøk højre parantes StartNumeriskVærdi phi venstre parantes x plus I normal y højre parantes SlutNumeriskVærdi kvadreret er lig med 0"
+      "expected": "venstre parentes parentes partielle afledte kvadreret parentes slut divideret med parentes partielle afledte x kvadreret parentes slut plus parentes partielle afledte kvadreret parentes slut divideret med parentes partielle afledte y kvadreret parentes slut højre parentes StartNumeriskVærdi phi venstre parentes x plus I normal y højre parentes SlutNumeriskVærdi kvadreret er lig med 0"
     },
     "Prime_0": {
       "expected": "x mærke"
@@ -394,10 +394,10 @@
       "expected": "stort A Sænket n Grundlinje lodret linie Sænket abc stort P Sænket Sænket n Sænket Grundlinje"
     },
     "issue_767_3": {
-      "expected": "s I n venstre parantes x højre parantes"
+      "expected": "s I n venstre parentes x højre parentes"
     },
     "issue_767_4": {
-      "expected": "sinus venstre parantes x højre parantes"
+      "expected": "sinus venstre parentes x højre parentes"
     }
   }
 }

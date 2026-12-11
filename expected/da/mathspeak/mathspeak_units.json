@@ -99,13 +99,13 @@
       "expected": "tommer Hævet negativ 1 Basis millimeter Hævet negativ 1"
     },
     "UnitDivide_default": {
-      "expected": "Start Brøk tommer Over millimeter Slut Brøk"
+      "expected": "tommer divideret med millimeter"
     },
     "UnitDivide_brief": {
-      "expected": "Start Brøk tommer Over millimeter Slut Brøk"
+      "expected": "tommer divideret med millimeter"
     },
     "UnitDivide_sbrief": {
-      "expected": "Brøk tommer Over millimeter SlutBrøk"
+      "expected": "tommer divideret med millimeter"
     },
     "UnitsSingle_0": {
       "expected": "kilometer"
@@ -147,22 +147,22 @@
       "expected": "sekunder meter Hævet negativ 1"
     },
     "UnitsSuperscript_5": {
-      "expected": "Start Brøk sekunder Over meter Slut Brøk Hævet negativ 1"
+      "expected": "sekunder divideret med meter Hævet negativ 1"
     },
     "UnitsSuperscript_6": {
-      "expected": "Start Brøk sekunder Over meter Slut Brøk Hævet negativ 1"
+      "expected": "sekunder divideret med meter Hævet negativ 1"
     },
     "UnitsSuperscript_7": {
       "expected": "3 meter Hævet negativ 1"
     },
     "UnitsSuperscript_8": {
-      "expected": "Start Brøk kilometer Over timer Slut Brøk"
+      "expected": "kilometer divideret med timer"
     },
     "UnitsSuperscript_9": {
-      "expected": "Newton Start Brøk kilometer Over timer Slut Brøk"
+      "expected": "Newton kilometer divideret med timer"
     },
     "UnitsSuperscript_10": {
-      "expected": "Start Brøk m Over kilometer Slut Brøk"
+      "expected": "m divideret med kilometer"
     },
     "UnitsSuperscript_11": {
       "expected": "3 kilometer timer"
@@ -174,10 +174,10 @@
       "expected": "kilometer sekunder kvadreret 3 m kilometer timer"
     },
     "UnitsExpressions_2": {
-      "expected": "3 m kilometer timer Start Brøk stort N Over sekunder kvadreret Slut Brøk"
+      "expected": "3 m kilometer timer stort N divideret med parentes sekunder kvadreret parentes slut"
     },
     "UnitsExpressions_3": {
-      "expected": "3 m kilometer timer Start Brøk Newton Over sekunder kvadreret Slut Brøk"
+      "expected": "3 m kilometer timer Newton divideret med parentes sekunder kvadreret parentes slut"
     },
     "UnitPlural_1": {
       "expected": "4 millimeter"
@@ -219,7 +219,7 @@
       "expected": "8000 links er lig med 8000 links er lig med 8000 links er lig med 320 stænger er lig med 320 stænger er lig med 320 rods er lig med 80 kæder er lig med 80 kæder er lig med 80 chains er lig med 8 furlong er lig med 8 furlong er lig med 8 furlongs er lig med 1 mil er lig med 1 mil er lig med 1 mile"
     },
     "issue_364_3": {
-      "expected": "43560 kvadratfod er lig med 43560 kvadratfod er lig med 43560 fod kvadreret er lig med 43560 mærke kvadreret er lig med 43560 square feet er lig med 4840 kvadratyard er lig med 4840 kvadratyard er lig med 4840 yards kvadreret er lig med 4840 square yards er lig med 160 kvadratrødder er lig med 160 kvadratrødder er lig med 160 stænger kvadreret er lig med 160 square rods er lig med 1 acres er lig med 1 acres er lig med 1 acre er lig med Start Brøk 1 Over 640 Slut Brøk kvadratmil er lig med Start Brøk 1 Over 640 Slut Brøk kvadratmil er lig med Start Brøk 1 Over 640 Slut Brøk mil kvadreret er lig med Start Brøk 1 Over 640 Slut Brøk square miles"
+      "expected": "43560 kvadratfod er lig med 43560 kvadratfod er lig med 43560 fod kvadreret er lig med 43560 mærke kvadreret er lig med 43560 square feet er lig med 4840 kvadratyard er lig med 4840 kvadratyard er lig med 4840 yards kvadreret er lig med 4840 square yards er lig med 160 kvadratrødder er lig med 160 kvadratrødder er lig med 160 stænger kvadreret er lig med 160 square rods er lig med 1 acres er lig med 1 acres er lig med 1 acre er lig med 1 divideret med 640 kvadratmil er lig med 1 divideret med 640 kvadratmil er lig med 1 divideret med 640 mil kvadreret er lig med 1 divideret med 640 square miles"
     },
     "issue_364_4": {
       "expected": "46656 kubiktommer er lig med 46656 kubiktommer er lig med 46656 tommer i tredje er lig med 46656 dobbelt mærke i tredje er lig med 46656 cubic inches er lig med 27 kubikfod er lig med 27 kubikfod er lig med 27 fod i tredje er lig med 27 mærke i tredje er lig med 27 cubic feet er lig med 1 kubikyards er lig med 1 kubikyards er lig med 1 yards i tredje er lig med 1 cubic yard"
@@ -246,16 +246,16 @@
       "expected": "tommer i tredje"
     },
     "UnitDiv_0": {
-      "expected": "Start Brøk kilometer kilogram sekunder kvadreret Over joule Slut Brøk"
+      "expected": "parentes kilometer kilogram sekunder kvadreret parentes slut divideret med joule"
     },
     "UnitDiv_1": {
-      "expected": "Start Brøk 3 kilometer 1 kilogram sekunder kvadreret Over joule Slut Brøk"
+      "expected": "parentes 3 kilometer 1 kilogram sekunder kvadreret parentes slut divideret med joule"
     },
     "UnitDiv_2": {
-      "expected": "Start Brøk 1 kilometer kilogram sekunder kvadreret Over joule Slut Brøk"
+      "expected": "parentes 1 kilometer kilogram sekunder kvadreret parentes slut divideret med joule"
     },
     "UnitDiv_3": {
-      "expected": "Start Brøk 1 kilometer kilogram sekunder kvadreret Over 5 joule Slut Brøk"
+      "expected": "parentes 1 kilometer kilogram sekunder kvadreret parentes slut divideret med parentes 5 joule parentes slut"
     },
     "UnitKm": {
       "expected": "kilometer"
