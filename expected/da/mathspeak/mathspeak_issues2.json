@@ -10,46 +10,46 @@
   "compare": true,
   "tests": {
     "MathspeakRoots_0": {
-      "expected": "StartRod a SlutRod"
+      "expected": "kvadratroden af a"
     },
     "MathspeakRoots_1": {
-      "expected": "RodEksponent 2 StartRod a SlutRod"
+      "expected": "kvadratroden af a"
     },
     "MathspeakRoots_2": {
-      "expected": "RodEksponent 3 StartRod a SlutRod"
+      "expected": "kubikroden af a"
     },
     "MathspeakRoots_3": {
-      "expected": "RodEksponent 4 StartRod a SlutRod"
+      "expected": "fjerderoden af a"
     },
     "MathspeakRoots_4": {
-      "expected": "IndlejretStartRod StartRod a SlutRod IndlejretSlutRod"
+      "expected": "kvadratroden af kvadratroden af a kvadratrod slut"
     },
     "MathspeakRoots_5": {
-      "expected": "IndlejretDobbeltStartRod IndlejretStartRod StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "kvadratroden af kvadratroden af kvadratroden af a kvadratrod slut kvadratrod slut"
     },
     "MathspeakRoots_6": {
-      "expected": "IndlejretRodEksponent 2 IndlejretStartRod RodEksponent 2 StartRod a SlutRod IndlejretSlutRod"
+      "expected": "kvadratroden af kvadratroden af a kvadratrod slut"
     },
     "MathspeakRoots_7": {
-      "expected": "IndlejretDobbeltRodEksponent 2 IndlejretDobbeltStartRod IndlejretRodEksponent 2 IndlejretStartRod RodEksponent 2 StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "kvadratroden af kvadratroden af kvadratroden af a kvadratrod slut kvadratrod slut"
     },
     "MathspeakRoots_8": {
-      "expected": "IndlejretRodEksponent 3 IndlejretStartRod RodEksponent 3 StartRod a SlutRod IndlejretSlutRod"
+      "expected": "kubikroden af kubikroden af a kubikrod slut"
     },
     "MathspeakRoots_9": {
-      "expected": "IndlejretDobbeltRodEksponent 3 IndlejretDobbeltStartRod IndlejretRodEksponent 3 IndlejretStartRod RodEksponent 3 StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "kubikroden af kubikroden af kubikroden af a kubikrod slut kubikrod slut"
     },
     "MathspeakRoots_10": {
-      "expected": "IndlejretRodEksponent 4 IndlejretStartRod RodEksponent 4 StartRod a SlutRod IndlejretSlutRod"
+      "expected": "fjerderoden af fjerderoden af a fjerderod slut"
     },
     "MathspeakRoots_11": {
-      "expected": "IndlejretDobbeltRodEksponent 4 IndlejretDobbeltStartRod IndlejretRodEksponent 4 IndlejretStartRod RodEksponent 4 StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "fjerderoden af fjerderoden af fjerderoden af a fjerderod slut fjerderod slut"
     },
     "MathspeakRoots_12": {
-      "expected": "IndlejretDobbeltRodEksponent 2 IndlejretDobbeltStartRod IndlejretRodEksponent 3 IndlejretStartRod RodEksponent 4 StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "kvadratroden af kubikroden af fjerderoden af a kubikrod slut kvadratrod slut"
     },
     "MathspeakRoots_13": {
-      "expected": "IndlejretDobbeltRodEksponent 4 IndlejretDobbeltStartRod IndlejretRodEksponent 3 IndlejretStartRod RodEksponent 2 StartRod a SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod"
+      "expected": "fjerderoden af kubikroden af kvadratroden af a kubikrod slut fjerderod slut"
     },
     "HtmlEntities_0": {
       "expected": "mindre end"
