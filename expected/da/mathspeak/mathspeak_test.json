@@ -100,13 +100,13 @@
       "expected": "stort I komma VersalOrd I I komma VersalOrd I I I komma VersalOrd I V komma stort V prik"
     },
     "Sample_2_1_1_default": {
-      "expected": "d er lig med StartRod venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret SlutRod"
+      "expected": "d er lig med kvadratroden af venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret kvadratrod slut"
     },
     "Sample_2_1_1_brief": {
-      "expected": "d er lig med StartRod venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret SlutRod"
+      "expected": "d er lig med kvadratroden af venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret kvadratrod slut"
     },
     "Sample_2_1_1_sbrief": {
-      "expected": "d er lig med Rod venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret SlutRod"
+      "expected": "d er lig med kvadratrod venstre parantes stort X minus x højre parantes kvadreret minus venstre parantes stort Y minus y højre parantes kvadreret kvadratrod slut"
     },
     "Sample_2_3_1_default": {
       "expected": "If stort A højrevendt pil stort B and stort B højrevendt pil stort C then stort A højrevendt pil stort C prik"
@@ -730,85 +730,85 @@
       "expected": "stort T Sænket n Sænket a Basis y"
     },
     "Sample_9_1_1_default": {
-      "expected": "StartRod 2 SlutRod"
+      "expected": "kvadratroden af 2"
     },
     "Sample_9_1_1_brief": {
-      "expected": "StartRod 2 SlutRod"
+      "expected": "kvadratroden af 2"
     },
     "Sample_9_1_1_sbrief": {
-      "expected": "Rod 2 SlutRod"
+      "expected": "kvadratrod 2"
     },
     "Sample_9_1_2_default": {
-      "expected": "StartRod m plus n SlutRod"
+      "expected": "kvadratroden af m plus n kvadratrod slut"
     },
     "Sample_9_1_2_brief": {
-      "expected": "StartRod m plus n SlutRod"
+      "expected": "kvadratroden af m plus n kvadratrod slut"
     },
     "Sample_9_1_2_sbrief": {
-      "expected": "Rod m plus n SlutRod"
+      "expected": "kvadratrod m plus n kvadratrod slut"
     },
     "Sample_9_2_1_default": {
-      "expected": "RodEksponent m plus n StartRod x plus y SlutRod"
+      "expected": "rodeksponent m plus n roden af x plus y rod slut"
     },
     "Sample_9_2_1_brief": {
-      "expected": "RodEksponent m plus n StartRod x plus y SlutRod"
+      "expected": "rodeksponent m plus n roden af x plus y rod slut"
     },
     "Sample_9_2_1_sbrief": {
-      "expected": "Eksponent m plus n Rod x plus y SlutRod"
+      "expected": "eksponent m plus n rod x plus y rod slut"
     },
     "Sample_9_2_2_default": {
-      "expected": "RodEksponent n StartRod x Hævet m Grundlinje SlutRod er lig med venstre parantes RodEksponent n StartRod x SlutRod højre parantes Hævet m Grundlinje er lig med x Hævet Start Brøk m Over n Slut Brøk Grundlinje komma x større end 0"
+      "expected": "rodeksponent n roden af x Hævet m Grundlinje rod slut er lig med venstre parantes rodeksponent n roden af x højre parantes Hævet m Grundlinje er lig med x Hævet Start Brøk m Over n Slut Brøk Grundlinje komma x større end 0"
     },
     "Sample_9_2_2_brief": {
-      "expected": "RodEksponent n StartRod x Hævet m Basis SlutRod er lig med venstre parantes RodEksponent n StartRod x SlutRod højre parantes Hævet m Basis er lig med x Hævet Start Brøk m Over n Slut Brøk Basis komma x større end 0"
+      "expected": "rodeksponent n roden af x Hævet m Basis rod slut er lig med venstre parantes rodeksponent n roden af x højre parantes Hævet m Basis er lig med x Hævet Start Brøk m Over n Slut Brøk Basis komma x større end 0"
     },
     "Sample_9_2_2_sbrief": {
-      "expected": "Eksponent n Rod x Hævet m Basis SlutRod er lig med venstre parantes Eksponent n Rod x SlutRod højre parantes Hævet m Basis er lig med x Hævet Brøk m Over n SlutBrøk Basis komma x større end 0"
+      "expected": "eksponent n rod x Hævet m Basis rod slut er lig med venstre parantes eksponent n rod x højre parantes Hævet m Basis er lig med x Hævet Brøk m Over n SlutBrøk Basis komma x større end 0"
     },
     "Sample_9_2_3_default": {
-      "expected": "RodEksponent 3 StartRod x SlutRod er lig med x Hævet en tredjedel"
+      "expected": "kubikroden af x er lig med x Hævet en tredjedel"
     },
     "Sample_9_2_3_brief": {
-      "expected": "RodEksponent 3 StartRod x SlutRod er lig med x Hævet en tredjedel"
+      "expected": "kubikroden af x er lig med x Hævet en tredjedel"
     },
     "Sample_9_2_3_sbrief": {
-      "expected": "Eksponent 3 Rod x SlutRod er lig med x Hævet en tredjedel"
+      "expected": "kubikrod x er lig med x Hævet en tredjedel"
     },
     "Sample_9_3_1_default": {
-      "expected": "IndlejretStartRod StartRod x plus 1 SlutRod plus StartRod y plus 1 SlutRod IndlejretSlutRod"
+      "expected": "kvadratroden af kvadratroden af x plus 1 kvadratrod slut plus kvadratroden af y plus 1 kvadratrod slut kvadratrod slut"
     },
     "Sample_9_3_1_brief": {
-      "expected": "IndlejrRodStartRod StartRod x plus 1 SlutRod plus StartRod y plus 1 SlutRod IndlejrRodSlutRod"
+      "expected": "kvadratroden af kvadratroden af x plus 1 kvadratrod slut plus kvadratroden af y plus 1 kvadratrod slut kvadratrod slut"
     },
     "Sample_9_3_1_sbrief": {
-      "expected": "IndlejrRodRod Rod x plus 1 SlutRod plus Rod y plus 1 SlutRod IndlejrRodSlutRod"
+      "expected": "kvadratrod kvadratrod x plus 1 kvadratrod slut plus kvadratrod y plus 1 kvadratrod slut kvadratrod slut"
     },
     "Sample_9_3_2_default": {
-      "expected": "IndlejretRodEksponent n IndlejretStartRod RodEksponent m StartRod x SlutRod IndlejretSlutRod er lig med IndlejretRodEksponent m IndlejretStartRod RodEksponent n StartRod x SlutRod IndlejretSlutRod"
+      "expected": "rodeksponent n roden af rodeksponent m roden af x rod slut er lig med rodeksponent m roden af rodeksponent n roden af x rod slut"
     },
     "Sample_9_3_2_brief": {
-      "expected": "IndlejrRodRodEksponent n IndlejrRodStartRod RodEksponent m StartRod x SlutRod IndlejrRodSlutRod er lig med IndlejrRodRodEksponent m IndlejrRodStartRod RodEksponent n StartRod x SlutRod IndlejrRodSlutRod"
+      "expected": "rodeksponent n roden af rodeksponent m roden af x rod slut er lig med rodeksponent m roden af rodeksponent n roden af x rod slut"
     },
     "Sample_9_3_2_sbrief": {
-      "expected": "IndlejrRodEksponent n IndlejrRodRod Eksponent m Rod x SlutRod IndlejrRodSlutRod er lig med IndlejrRodEksponent m IndlejrRodRod Eksponent n Rod x SlutRod IndlejrRodSlutRod"
+      "expected": "eksponent n rod eksponent m rod x rod slut er lig med eksponent m rod eksponent n rod x rod slut"
     },
     "Sample_9_3_3_default": {
-      "expected": "x Hævet e minus 2 Grundlinje er lig med Indlejret3StartRod x IndlejretDobbeltRodEksponent 3 IndlejretDobbeltStartRod x IndlejretRodEksponent 4 IndlejretStartRod x RodEksponent 5 StartRod x prik prik prik SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod Indlejret3SlutRod komma x element i stort R dobbeltstreget"
+      "expected": "x Hævet e minus 2 Grundlinje er lig med kvadratroden af x kubikroden af x fjerderoden af x femteroden af x prik prik prik femterod slut fjerderod slut kubikrod slut kvadratrod slut komma x element i stort R dobbeltstreget"
     },
     "Sample_9_3_3_brief": {
-      "expected": "x Hævet e minus 2 Basis er lig med IndlejrRod3StartRod x IndlejrRodDobbeltRodEksponent 3 IndlejrRodDobbeltStartRod x IndlejrRodRodEksponent 4 IndlejrRodStartRod x RodEksponent 5 StartRod x prik prik prik SlutRod IndlejrRodSlutRod IndlejrRodDobbeltSlutRod IndlejrRod3SlutRod komma x element i stort R dobbeltstreget"
+      "expected": "x Hævet e minus 2 Basis er lig med kvadratroden af x kubikroden af x fjerderoden af x femteroden af x prik prik prik femterod slut fjerderod slut kubikrod slut kvadratrod slut komma x element i stort R dobbeltstreget"
     },
     "Sample_9_3_3_sbrief": {
-      "expected": "x Hævet e minus 2 Basis er lig med IndlejrRod3Rod x IndlejrRodDobbeltEksponent 3 IndlejrRodDobbeltRod x IndlejrRodEksponent 4 IndlejrRodRod x Eksponent 5 Rod x prik prik prik SlutRod IndlejrRodSlutRod IndlejrRodDobbeltSlutRod IndlejrRod3SlutRod komma x element i stort R dobbeltstreget"
+      "expected": "x Hævet e minus 2 Basis er lig med kvadratrod x kubikrod x fjerderod x femterod x prik prik prik femterod slut fjerderod slut kubikrod slut kvadratrod slut komma x element i stort R dobbeltstreget"
     },
     "Sample_9_3_4_default": {
-      "expected": "Start Brøk 2 Over pi Slut Brøk er lig med Start Brøk StartRod 2 SlutRod Over 2 Slut Brøk Start Brøk IndlejretStartRod 2 plus StartRod 2 SlutRod IndlejretSlutRod Over 2 Slut Brøk Start Brøk IndlejretDobbeltStartRod 2 plus IndlejretStartRod 2 plus StartRod 2 SlutRod IndlejretSlutRod IndlejretDobbeltSlutRod Over 2 Slut Brøk prik prik prik"
+      "expected": "Start Brøk 2 Over pi Slut Brøk er lig med Start Brøk kvadratroden af 2 Over 2 Slut Brøk Start Brøk kvadratroden af 2 plus kvadratroden af 2 kvadratrod slut Over 2 Slut Brøk Start Brøk kvadratroden af 2 plus kvadratroden af 2 plus kvadratroden af 2 kvadratrod slut kvadratrod slut Over 2 Slut Brøk prik prik prik"
     },
     "Sample_9_3_4_brief": {
-      "expected": "Start Brøk 2 Over pi Slut Brøk er lig med Start Brøk StartRod 2 SlutRod Over 2 Slut Brøk Start Brøk IndlejrRodStartRod 2 plus StartRod 2 SlutRod IndlejrRodSlutRod Over 2 Slut Brøk Start Brøk IndlejrRodDobbeltStartRod 2 plus IndlejrRodStartRod 2 plus StartRod 2 SlutRod IndlejrRodSlutRod IndlejrRodDobbeltSlutRod Over 2 Slut Brøk prik prik prik"
+      "expected": "Start Brøk 2 Over pi Slut Brøk er lig med Start Brøk kvadratroden af 2 Over 2 Slut Brøk Start Brøk kvadratroden af 2 plus kvadratroden af 2 kvadratrod slut Over 2 Slut Brøk Start Brøk kvadratroden af 2 plus kvadratroden af 2 plus kvadratroden af 2 kvadratrod slut kvadratrod slut Over 2 Slut Brøk prik prik prik"
     },
     "Sample_9_3_4_sbrief": {
-      "expected": "Brøk 2 Over pi SlutBrøk er lig med Brøk Rod 2 SlutRod Over 2 SlutBrøk Brøk IndlejrRodRod 2 plus Rod 2 SlutRod IndlejrRodSlutRod Over 2 SlutBrøk Brøk IndlejrRodDobbeltRod 2 plus IndlejrRodRod 2 plus Rod 2 SlutRod IndlejrRodSlutRod IndlejrRodDobbeltSlutRod Over 2 SlutBrøk prik prik prik"
+      "expected": "Brøk 2 Over pi SlutBrøk er lig med Brøk kvadratrod 2 Over 2 SlutBrøk Brøk kvadratrod 2 plus kvadratrod 2 kvadratrod slut Over 2 SlutBrøk Brøk kvadratrod 2 plus kvadratrod 2 plus kvadratrod 2 kvadratrod slut kvadratrod slut Over 2 SlutBrøk prik prik prik"
     },
     "Sample_10_1_1_default": {
       "expected": "Start Brøk 5 x Gennemstreg y SlutGennemstreg Over 2 Gennemstreg y SlutGennemstreg Slut Brøk er lig med fem halve x"
